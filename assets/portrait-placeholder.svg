@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <!-- Portrait placeholder. Replace with assets/portrait.jpg (4:5) and update the <img> src in index.html. -->
+  <rect width="600" height="750" fill="#DAD9D3"/>
+  <circle cx="460" cy="150" r="250" fill="#F5F3EE" opacity=".45"/>
+  <g stroke="#242424" stroke-opacity=".07"><path d="M150 0V750M300 0V750M450 0V750M0 250H600M0 500H600"/></g>
+  <path d="M140 750V310a160 160 0 0 1 320 0V750Z" fill="#A5A58D" opacity=".55"/>
+  <g fill="#77766F" opacity=".7">
+    <path d="M110 750C110 600 190 528 300 528S490 600 490 750Z"/>
+    <rect x="266" y="430" width="68" height="120"/>
+    <ellipse cx="300" cy="352" rx="88" ry="108"/>
+  </g>
+  <circle cx="486" cy="612" r="30" fill="#C9785B"/>
+  <text x="32" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#242424" opacity=".55">PORTRAIT — PLACEHOLDER</text>
+  <text x="32" y="720" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#242424" opacity=".7">Kateryna S.</text>
+</svg>
